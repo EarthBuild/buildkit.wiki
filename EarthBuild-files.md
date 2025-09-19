@@ -90,7 +90,15 @@ A	util/tracing/detect/delegated/delegated_test.go
 # Modified by EarthBuild
 
 ```console
-git diff --name-only moby/master...origin/main | grep -v vendor
+$ git remote -v                                                 
+moby    git@github.com:moby/buildkit.git (fetch)
+moby    git@github.com:moby/buildkit.git (push)
+origin  git@github.com:EarthBuild/buildkit.git (fetch)
+origin  git@github.com:EarthBuild/buildkit.git (push)
+upstream        git@github.com:earthly/buildkit.git (fetch)
+upstream        git@github.com:earthly/buildkit.git (push)
+
+$ git diff --name-only moby/master...origin/main | grep -v vendor
 .github/workflows/.test.yml
 .github/workflows/buildkit.yml
 .github/workflows/buildx-image.yml
